@@ -1,0 +1,7 @@
+node_modules/
+*.log
+# keep temporary artifacts out of the tree
+.DS_Store
+AGENTS.md
+/dist
+.env
