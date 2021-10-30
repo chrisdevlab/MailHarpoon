@@ -13,6 +13,7 @@ MailHarpoon is a personal solo project that automates curated delivery reminders
 
 ## Getting Started
 1. Clone the repo and inspect `docs/README.md` for conceptual notes.
+2. Copy `mocks/sample_jobs.json` and tweak it to match your recipients before running the CLI.
 2. Use `python -m mailharpoon run --jobs <path>` once the `src/mailharpoon.py` file is in place.
 3. Iterate by adding new modules under `src/` and jotting down ideas in `docs/`.
 
